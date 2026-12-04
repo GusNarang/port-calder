@@ -19,6 +19,8 @@ A chunky, sun-soaked open-world toy city you can play in the browser. Jack any c
 
 In tanks, armoured trucks and gunships, left click fires the gun and right click fires the heavy weapon.
 
+At four stars a police chopper joins the chase. Put your crosshair on it to lock on: every weapon then aims at it, and rockets and shells home in. Shoot it down and the next one takes about 35 seconds to arrive.
+
 ## Running it locally
 
 The whole game is one file, `index.html`. Open it in a browser, or serve the folder with any static file server. It loads [three.js](https://threejs.org/) r128 from cdnjs, so it needs an internet connection.
