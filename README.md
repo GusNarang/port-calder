@@ -16,6 +16,7 @@ A chunky, sun-soaked open-world toy city on a bay, playable in the browser. Jack
 | 1–5 | Fists, pistol, SMG, shotgun, rifle · mouse wheel cycles |
 | I | Arsenal mode: every gun, endless ammo and grenades |
 | M · H · N · Esc | City map · horn · mute · pause |
+| T | Change radio station in a vehicle · turn the soundtrack on or off on foot |
 
 In tanks, armoured trucks, gunships and jets, left click fires the gun and right click fires the heavy weapon.
 
@@ -27,6 +28,12 @@ Hold five stars for 30 seconds and the army is deployed. Tanks, armoured trucks 
 
 Toro V12 supercars are low wedge-shaped cars with scissor doors, and the fastest cars in the city. You start on the sidewalk next to a green one with its doors up. More turn up in traffic, in parking spots and outside the Vance Island mansion. The doors drop shut when you drive off and swing back up when you get out.
 
+Getting in a car, you walk to the door, open it and climb in. If someone is driving, you yank them out onto the road first. Getting out opens the door and you step out beside it.
+
+Radio: every car has a radio tuned to one of five stations (Calder FM, Riptide 98.4, Harbour Lo-Fi, Redline Rock and Sunset Disco), and the station name and song pop up at the top of the screen. Press T to change station or switch it off. The music is original and composed in the browser as it plays. On foot a soundtrack plays instead, and it picks up when you are wanted.
+
+Parachute: bail out of a helicopter or jet more than about 6 m up and a parachute opens. WASD steers, Shift spills air to drop faster, and Space opens it early.
+
 Boats: W throttles, S reverses, A and D steer. Press E near a jetty or the shore to hop out; anywhere else you swim ashore. Police boats come after you on the water when you are wanted.
 
 ## Places to go
@@ -36,10 +43,10 @@ Boats: W throttles, S reverses, A and D steer. Press E near a jetty or the shore
 - **Calder Marina.** Wooden jetties on the bay with a speedboat, a dinghy, a yacht and a police boat tied up. More boats sit at the docks and off Vance Island, and a stash floats on a buoy out in the bay.
 - **Calder Hills.** A headland of rolling hills west of the bay, with the CALDER letters on the slope and a dirt trail up to a lookout with a radio mast. Drive the trail to the summit for a stash.
 - **Port of Calder.** Container yards, cranes and a cargo ship. Land a helicopter on the ship's helipad for a stash.
-- **Riptide Crew turf.** A fenced gang yard and warehouse at the docks. Walk in and the crew shoots. There is a big stash inside.
+- **Riptide Crew turf.** A fenced gang yard and warehouse at the docks. Walk in and the crew shoots. There is a $6,000 stash inside. The crew also has two technicals (armoured pickups with mounted guns) and a war rig. Provoke them and the armour comes after you.
 - **Calder Refinery.** Fuel tanks, gas spheres and a flare stack. Blow up one tank and the rest go up in a chain, leaving fires behind.
 - **Redline Stunt Park.** A race track with jump ramps. Drive north through the start line to begin a timed lap, hit the orange gates in order, and get paid for a fast lap. Your best time is saved.
-- **Vance Island.** A mansion across an arched bridge, with armed guards, a pool and a roof helipad with a stash.
+- **Vance Island.** A mansion across an arched bridge, with armed guards, a pool and a roof helipad with an $8,000 stash. Vance security has two armoured SUVs and an armoured cash truck. Blow up the truck and it spills thousands in cash. Guards and gang members drop cash too.
 
 Cars that end up in the sea sink, and you swim ashore. Boats that burn out sink too.
 
