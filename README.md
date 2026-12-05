@@ -25,6 +25,8 @@ At four stars a police chopper joins the chase. Put your crosshair on it to lock
 
 Hold five stars for 30 seconds and the army is deployed. Tanks, armoured trucks and jeeps hunt you on the roads, soldiers jump out when you are on foot, a gunship circles overhead firing its chain gun and rockets, and fighter jets fly bombing runs across your position every 20 seconds or so. The HUD counts down before they arrive. Lock on to the gunship and jets to shoot them down. The army stands down once you drop below four stars.
 
+Toro V12 supercars are low wedge-shaped cars with scissor doors, and the fastest cars in the city. You start on the sidewalk next to a green one with its doors up. More turn up in traffic, in parking spots and outside the Vance Island mansion. The doors drop shut when you drive off and swing back up when you get out.
+
 Boats: W throttles, S reverses, A and D steer. Press E near a jetty or the shore to hop out; anywhere else you swim ashore. Police boats come after you on the water when you are wanted.
 
 ## Places to go
