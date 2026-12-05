@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Port Calder</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Cdefs%3E%3ClinearGradient%20id%3D's'%20x1%3D'0'%20y1%3D'0'%20x2%3D'0'%20y2%3D'1'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23fff1a8'%2F%3E%3Cstop%20offset%3D'.5'%20stop-color%3D'%23ffb238'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23e8452c'%2F%3E%3C%2FlinearGradient%3E%3CclipPath%20id%3D'c'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cg%20clip-path%3D'url(%23c)'%3E%3Crect%20width%3D'64'%20height%3D'64'%20fill%3D'%2317202c'%2F%3E%3Ccircle%20cx%3D'32'%20cy%3D'38'%20r%3D'21'%20fill%3D'url(%23s)'%2F%3E%3Crect%20x%3D'9'%20y%3D'25'%20width%3D'9'%20height%3D'16'%20fill%3D'%2317202c'%2F%3E%3Crect%20x%3D'19'%20y%3D'31'%20width%3D'7'%20height%3D'10'%20fill%3D'%2317202c'%2F%3E%3Crect%20x%3D'38'%20y%3D'19'%20width%3D'8'%20height%3D'22'%20fill%3D'%2317202c'%2F%3E%3Crect%20x%3D'47'%20y%3D'28'%20width%3D'8'%20height%3D'13'%20fill%3D'%2317202c'%2F%3E%3Crect%20y%3D'41'%20width%3D'64'%20height%3D'23'%20fill%3D'%232f8fc0'%2F%3E%3Crect%20x%3D'14'%20y%3D'45'%20width%3D'36'%20height%3D'3'%20rx%3D'1.5'%20fill%3D'%23ffc23d'%2F%3E%3Crect%20x%3D'20'%20y%3D'51'%20width%3D'24'%20height%3D'3'%20rx%3D'1.5'%20fill%3D'%23ff8a2b'%2F%3E%3Crect%20x%3D'26'%20y%3D'57'%20width%3D'12'%20height%3D'3'%20rx%3D'1.5'%20fill%3D'%23e8452c'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: loud, sunny, toy-like crime sandbox with real bite
    IDEA: a chunky low-poly toy city seen from a high chase camera
@@ -57,9 +58,12 @@ kbd{font:600 13px Inter,sans-serif;background:#f2efe8;color:#111;border-radius:3
 #ch .rl{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;opacity:0}
 .dmg{position:fixed;font:700 18px Oswald,sans-serif;color:#fff;text-shadow:0 2px 0 #000;pointer-events:none;transform:translate(-50%,-50%);white-space:nowrap}
 #big{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;font:700 clamp(56px,12vw,140px)/1 Oswald,Impact,sans-serif;color:#d0352c;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.8);opacity:0;transition:opacity .8s}
-#ov{position:fixed;inset:0;display:flex;align-items:flex-end;padding:max(5vw,20px);background:linear-gradient(180deg,rgba(8,10,14,0) 25%,rgba(8,10,14,.88) 100%),linear-gradient(90deg,rgba(8,10,14,.78),rgba(8,10,14,0) 65%);z-index:10}
-.card{max-width:580px}
+#ov{position:fixed;inset:0;display:flex;align-items:flex-start;overflow-y:auto;padding:max(5vw,20px);background:linear-gradient(180deg,rgba(8,10,14,0) 25%,rgba(8,10,14,.88) 100%),linear-gradient(90deg,rgba(8,10,14,.78),rgba(8,10,14,0) 65%);z-index:10}
+.card{max-width:580px;margin-top:auto}
 .card h1{font:700 clamp(56px,9vw,104px)/.95 Oswald,Impact,sans-serif;margin:0 0 12px;color:#fff6e4;text-shadow:0 4px 0 #000;text-wrap:balance}
+#ovh .logo{display:inline-block;position:relative;font-size:min(1em,11vh);transform:rotate(-4deg);transform-origin:0 100%;margin:.5em 0 .1em;text-shadow:none}
+#ovh .lp{font:400 .3em/1 Bungee,Impact,sans-serif;color:#fff6e4;background:#d0352c;padding:.22em .45em .16em;border-radius:.18em;box-shadow:0 .1em 0 #5a120d,0 .18em .35em rgba(0,0,0,.45);position:absolute;left:.2em;top:-.4em;z-index:1;transform:rotate(-3deg)}
+#ovh .lc{font:400 1em/1.02 Bungee,Impact,sans-serif;padding:0 .04em;background:linear-gradient(180deg,#fff1a8 8%,#ffc23d 40%,#ff8a2b 70%,#e8452c 96%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.022em #2a1208;filter:drop-shadow(0 .035em 0 #8a3414) drop-shadow(0 .035em 0 #5a1f0b) drop-shadow(0 .035em 0 #2a1208) drop-shadow(0 .12em .1em rgba(0,0,0,.55))}
 .card p{margin:0 0 18px;color:#e2dccf;max-width:60ch}
 .keys{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:14px;color:#d6d0c3;margin:0 0 24px;align-items:center}
 .keys kbd{justify-self:start}
@@ -93,7 +97,7 @@ button:disabled{opacity:.5;cursor:default}
 <div id="big"></div>
 <div id="shop" class="hide"><h2>Calder Arms</h2><p>Cash only. No questions.</p><div id="shoprows"></div><button class="close" id="shopx">Leave (E)</button></div>
 <div id="ov"><div class="card">
-  <h1 id="ovh">Port Calder</h1>
+  <h1 id="ovh"><span class="logo"><span class="lp">Port</span> <span class="lc">Calder</span></span></h1>
   <p id="ovp">A chunky, sun-soaked toy city on the bay. Jack any car and shoot it out with the cops, take a speedboat out of Calder Marina, drive the trail up Calder Hills, run timed laps at the Redline Stunt Park, raid the Riptide Crew's warehouse, or cross the bridge to the guarded mansion on Vance Island. Break into Fort Calder for tanks, gunships and fighter jets. Rockets and crashes bring buildings down, and if you hold five stars for too long, the army comes for you.</p>
   <div class="keys">
     <kbd>WASD</kbd><span>Walk, drive or fly · Shift to sprint</span>
