@@ -1,6 +1,6 @@
 # Port Calder
 
-A chunky, sun-soaked open-world toy city on a bay, playable in the browser. Jack any car or boat, shoot it out with the cops, or break into Fort Calder, the army base south of the city, and steal a tank, an attack helicopter or a fighter jet. Rockets, tank shells and hard crashes punch holes in buildings until they come down, and blasts crater the roads.
+A chunky, sun-soaked open-world toy city on a bay, playable in the browser. Jack any car or boat, shoot it out with the cops, switch sides and run your own police squad, or break into Fort Calder, the army base south of the city, and steal a tank, an attack helicopter or a fighter jet. Rockets, tank shells and hard crashes punch holes in buildings until they come down, and blasts crater the roads.
 
 **Play it:** https://gusnarang.github.io/port-calder/
 
@@ -17,6 +17,8 @@ A chunky, sun-soaked open-world toy city on a bay, playable in the browser. Jack
 | I | Arsenal mode: every gun, endless ammo and grenades |
 | M · H · N · Esc | City map · horn · mute · pause |
 | T | Change radio station in a vehicle · turn the soundtrack on or off on foot |
+| O | Police mode: take over a nearby officer, or badge in from a cop car or Precinct 9 · O again goes off duty |
+| B · Z · X · C | On duty: call backup · send the squad to the cursor · regroup on you · plan a raid at the cursor |
 
 In tanks, armoured trucks, gunships and jets, left click fires the gun and right click fires the heavy weapon.
 
@@ -33,6 +35,19 @@ Getting in a car, you walk to the door, open it and climb in. If someone is driv
 Radio: every car has a radio tuned to one of five stations (Calder FM, Riptide 98.4, Harbour Lo-Fi, Redline Rock and Sunset Disco), and the station name and song pop up at the top of the screen. Press T to change station or switch it off. The music is original and composed in the browser as it plays. On foot a soundtrack plays instead, and it picks up when you are wanted.
 
 Parachute: bail out of a helicopter or jet more than about 6 m up and a parachute opens. WASD steers, Shift spills air to drop faster, and Space opens it early.
+
+## Police mode
+
+Press O near a police officer to take over their body. Your old self wanders off as a civilian, and any officers nearby join your squad. You can also press O sitting in a police car or standing outside Precinct 9. You need zero stars to put on the badge.
+
+On duty:
+
+- **Squad.** B calls a patrol car with two officers (SWAT vans turn up for raids). Officers follow you on foot, climb back into their cars or ride along with you when you drive, and shoot at any armed suspect or hostile gang member they can see. Z sends everyone to the spot under the cursor, X calls them back to you. On the map (M), left click dispatches the squad anywhere in the city.
+- **Raids.** C, or right click on the map, plans a raid. Pick any city block and a crew of armed suspects, including a tougher boss, holes up there. The purple D icons on the map are known hideouts that pay more. Raid the Riptide Crew yard or the Vance Island mansion and you have to take down ten of them while they keep sending reinforcements. A finished gang raid keeps the turf quiet for four minutes. Your squad rolls to the target with sirens on and holds there until you arrive, or follows you in if you press X.
+- **Crime calls.** Dispatch sends you to armed robberies, drug deals, muggings and stolen cars, marked with an orange beacon. Muggers run when they see you, so catch them on foot. Stolen cars flee, and the suspects bail out once the car is shot up.
+- **Arrests.** Hurt suspects and gang members often give up and put their hands in the air. Press E next to them to cuff them for a bonus, or let your squad do it. Cleared calls, raids and arrests earn promotions from Rookie up to Captain, and each rank lets you run more units.
+- **Siren.** H toggles the siren in a police car, and traffic pulls over for you.
+- **Internal Affairs.** Your bullets pass through your own squad, but killing an officer or a suspect who surrendered earns a strike. Three strikes and your badge is revoked with three stars on your head. Killing a civilian docks $250 from your pay.
 
 Boats: W throttles, S reverses, A and D steer. Press E near a jetty or the shore to hop out; anywhere else you swim ashore. Police boats come after you on the water when you are wanted.
 
